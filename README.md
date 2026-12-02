@@ -1,4 +1,4 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
 A Lua version (with ImGui) of the Javsacript version (based on Emscripten+Lua Symmath) of the Lua version (Symmath-based) of the metric visualization and diff geom calculation tool.
 Javascript version is here http://christopheremoore.net/metric .
@@ -13,5 +13,4 @@ Javascript version is here http://christopheremoore.net/metric .
 
 TODO
 - For Gaussian & Ricci curvatures: compile the equations to OpenCL, update the curvature values to a buffer, reduce to find min and max on that buffer (instead of searching for it via the CPU like I do now)
-- Hide geodesics when showing Gaussian, Ricci, Riemann curvature.  Only show arrows in the selected directions for Ricci and Riemann curvatures.  Don't have a 'direction' picker for Gaussian curvature, and add a 2nd one for Riemann curvature. 
-
+- Hide geodesics when showing Gaussian, Ricci, Riemann curvature.  Only show arrows in the selected directions for Ricci and Riemann curvatures.  Don't have a 'direction' picker for Gaussian curvature, and add a 2nd one for Riemann curvature.
