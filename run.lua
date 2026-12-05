@@ -712,7 +712,7 @@ function App:getCoord(mx,my)
 	gl.glViewport(0, 0, self.fbo.width, self.fbo.height)
 	self.fbo:bind()
 	assert(self.fbo:check())
-	gl.glClear(bit.bor(gl.GL_DEPTH_BUFFER_BIT, gl.GL_COLOR_BUFFER_BIT))
+	gl.glClear(gl.GL_DEPTH_BUFFER_BIT | gl.GL_COLOR_BUFFER_BIT)
 	self:drawMesh'pick'
 	local ix = math.floor(self.fbo.width * mx)
 	local iy = math.floor(self.fbo.height * my)
@@ -761,7 +761,7 @@ function App:update()
 		end
 	end
 
-	gl.glClear(bit.bor(gl.GL_COLOR_BUFFER_BIT, gl.GL_DEPTH_BUFFER_BIT))
+	gl.glClear(gl.GL_COLOR_BUFFER_BIT | gl.GL_DEPTH_BUFFER_BIT)
 	self.view:setupProjection(self.width / self.height)
 	self:drawMesh'display'
 
